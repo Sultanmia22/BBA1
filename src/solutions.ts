@@ -4,9 +4,9 @@ const multiplyValue  = (value: number, multiplier?: number): number => {
     return multiplier !== undefined ? value * multiplier : value * 2
 };
 
-const result = multiplyValue(10, 5);
+ multiplyValue(10, 5);
 
-// console.log(result)
+
 
 
 // solution 2:
@@ -25,7 +25,17 @@ const processInput = (value: TValue): string | number =>{
      }
 }
 
-const result2 = processInput("  TypeScript  ");
+ processInput("  TypeScript  ");
 
-// console.log(result2)
+
+
+// solution 3: 
+type TCoordinate = readonly [number, number, string];
+const formatCoordinate  = (input: TCoordinate): string => {
+    const [latitude, longitude, locationName] = input
+
+    return `Location: ${locationName} (${latitude}, ${longitude})`
+};
+
+formatCoordinate([23.81, 90.41, "Dhaka"]);
 

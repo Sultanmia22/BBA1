@@ -2,7 +2,7 @@
 const multiplyValue = (value, multiplier) => {
     return multiplier !== undefined ? value * multiplier : value * 2;
 };
-const result = multiplyValue(10, 5);
+multiplyValue(10, 5);
 const processInput = (value) => {
     if (typeof value === "string") {
         return value.trim().toLowerCase();
@@ -19,7 +19,11 @@ const processInput = (value) => {
         }
     }
 };
-const result2 = processInput("  TypeScript  ");
+processInput("  TypeScript  ");
+const formatCoordinate = (input) => {
+    const [latitude, longitude, locationName] = input;
+    return `Location: ${locationName} (${latitude}, ${longitude})`;
+};
+formatCoordinate([23.81, 90.41, "Dhaka"]);
 export {};
-// console.log(result2)
 //# sourceMappingURL=solutions.js.map
