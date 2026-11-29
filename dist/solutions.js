@@ -25,5 +25,10 @@ const formatCoordinate = (input) => {
     return `Location: ${locationName} (${latitude}, ${longitude})`;
 };
 formatCoordinate([23.81, 90.41, "Dhaka"]);
+// Solution 4: 
+const concatenateArrays = (...arrays) => {
+    return arrays.flat();
+};
+concatenateArrays(["a", "b"], ["c", "d"]);
 export {};
 //# sourceMappingURL=solutions.js.map

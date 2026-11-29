@@ -39,3 +39,10 @@ const formatCoordinate  = (input: TCoordinate): string => {
 
 formatCoordinate([23.81, 90.41, "Dhaka"]);
 
+
+// Solution 4: 
+const concatenateArrays = <T>(...arrays: T[][]): T[] => {
+    return arrays.flat()
+}
+
+concatenateArrays(["a", "b"], ["c", "d"]);
