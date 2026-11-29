@@ -1,15 +1,14 @@
-// Solution 1:
+
 
 const multiplyValue  = (value: number, multiplier?: number): number => {
     return multiplier !== undefined ? value * multiplier : value * 2
 };
 
- multiplyValue(10, 5);
 
 
 
 
-// solution 2:
+
 type TValue = string | number | boolean 
 const processInput = (value: TValue): string | number =>{
      if(typeof value === "string"){
@@ -25,11 +24,11 @@ const processInput = (value: TValue): string | number =>{
      }
 }
 
- processInput("  TypeScript  ");
 
 
 
-// solution 3: 
+
+
 type TCoordinate = readonly [number, number, string];
 const formatCoordinate  = (input: TCoordinate): string => {
     const [latitude, longitude, locationName] = input
@@ -37,18 +36,17 @@ const formatCoordinate  = (input: TCoordinate): string => {
     return `Location: ${locationName} (${latitude}, ${longitude})`
 };
 
-formatCoordinate([23.81, 90.41, "Dhaka"]);
 
 
-// Solution 4: 
+
 const concatenateArrays = <T>(...arrays: T[][]): T[] => {
     return arrays.flat()
 }
 
-concatenateArrays(["a", "b"], ["c", "d"]);
 
 
-// Solution 5: 
+
+
 interface Course {
     title: string,
     students: number,
@@ -61,24 +59,17 @@ const getPopularCourses = (course: Course[], minStudents: number): Course[] => {
     return result
 }
 
-const courses = [
-  { title: "TypeScript Mastery", students: 120, isPublished: true },
-  { title: "Draft Course", students: 200, isPublished: false },
-  { title: "Basic HTML", students: 45, isPublished: true },
-  { title: "Next.js Pro", students: 85, isPublished: true }
-];
-
-getPopularCourses(courses, 80)
 
 
-// solution 6: 
+
+
+
 const pluckValues = <T, K extends keyof T> (items: T[], key: K): T[K][] => {
     const result = items.map((item) => item[key])
     return result
 };
 
 
-// Solution 7: 
 class Employee {
     protected name: string;
     private baseSalary: number;
@@ -107,7 +98,6 @@ class Manager extends Employee {
 }
 
 
-// Solution 8
 
 const validateAgeAsync  = (age: number) : Promise<string> => {
     return new Promise ((resolve,reject) => {
