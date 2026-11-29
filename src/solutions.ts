@@ -69,3 +69,11 @@ const courses = [
 ];
 
 getPopularCourses(courses, 80)
+
+
+// solution 6: 
+const pluckValues = <T, K extends keyof T> (items: T[], key: K): T[K][] => {
+    const result = items.map((item) => item[key])
+    return result
+};
+

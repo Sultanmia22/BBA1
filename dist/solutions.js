@@ -42,5 +42,10 @@ const courses = [
     { title: "Next.js Pro", students: 85, isPublished: true }
 ];
 getPopularCourses(courses, 80);
+// solution 6: 
+const pluckValues = (items, key) => {
+    const result = items.map((item) => item[key]);
+    return result;
+};
 export {};
 //# sourceMappingURL=solutions.js.map
