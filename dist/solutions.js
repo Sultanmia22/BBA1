@@ -47,5 +47,39 @@ const pluckValues = (items, key) => {
     const result = items.map((item) => item[key]);
     return result;
 };
+// Solution 7: 
+class Employee {
+    name;
+    baseSalary;
+    constructor(name, baseSalary) {
+        this.name = name,
+            this.baseSalary = baseSalary;
+    }
+    ;
+    getDetails() {
+        return `Employee: ${this.name}, Base Salary: ${this.baseSalary}`;
+    }
+}
+class Manager extends Employee {
+    department;
+    constructor(name, baseSalary, department) {
+        super(name, baseSalary);
+        this.department = department;
+    }
+    getRoleInfo() {
+        return `Manager of ${this.department}: ${this.name}`;
+    }
+}
+// Solution 8
+const validateAgeAsync = (age) => {
+    return new Promise((resolve, reject) => {
+        if (age >= 18) {
+            setTimeout(() => resolve("Access Granted"), 1000);
+        }
+        else {
+            reject(new Error("Access Denied: Must be 18 or older"));
+        }
+    });
+};
 export {};
 //# sourceMappingURL=solutions.js.map
